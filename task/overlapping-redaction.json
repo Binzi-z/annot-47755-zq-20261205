@@ -1,0 +1,38 @@
+{
+  "devices": [
+    [
+      "d1",
+      "cut",
+      "wash"
+    ],
+    [
+      "d2",
+      "wash",
+      "cut"
+    ]
+  ],
+  "views": [
+    {
+      "bucket": [
+        2,
+        4
+      ],
+      "swap": [
+        0,
+        1
+      ]
+    },
+    {
+      "bucket": [
+        3,
+        5
+      ],
+      "swap": []
+    }
+  ],
+  "duration": [
+    1,
+    2
+  ],
+  "budget": 1
+}
